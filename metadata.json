@@ -1,0 +1,6 @@
+{
+  "name": "Linklytics",
+  "description": "Full-stack URL shortener and link analytics platform with custom aliases, QR codes, click tracking, and MongoDB Atlas persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
